@@ -1,4 +1,4 @@
-pub fn parse<'a>(input: &str) -> impl Iterator<Item = u8> + 'a {
+pub fn parse<'a>(input: &'a str) -> impl Iterator<Item = u8> + 'a {
     todo!("Parse is not yet implemented");
 }
 
